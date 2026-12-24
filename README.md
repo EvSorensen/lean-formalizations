@@ -2,7 +2,7 @@
 
 This catalogue collects Lean 4 proofs about the directed landscape, the KPZ fixed point, and random growth models. Each project has its own repository. Follow a project title for the full scope of the proofs, dependencies, and build instructions.
 
-Evan Sorensen, Assistant Professor of Mathematics at Indiana University, directed this Lean formalization.
+Evan Sorensen, Assistant Professor of Mathematics at Indiana University, directed these Lean formalizations. Some are completed with collaborations from others.
 
 ## Projects
 
